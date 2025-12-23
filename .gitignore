@@ -1,0 +1,14 @@
+# Environnement virtuel
+env/
+techveille/
+*.pyc
+
+# Bases de données locales
+*.db
+
+# Fichiers de logs
+*.log
+
+# Clés API
+*.key
+config_secrets.py
